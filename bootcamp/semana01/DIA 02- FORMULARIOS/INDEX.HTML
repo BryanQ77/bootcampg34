@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+        >
+</head>
+<body>
+    <MAIN class="container">
+        <h1>Forularios + Inputs</h1>
+        <form>
+            <h2>Inputs</h2>
+            <label for="input1"> Input tipo texto</label>
+            <input id="input1" placeholder="Ingresa algun texto"/>
+            <label>
+                Input (solo lectura)
+                <input readonly value="Copia este codigo" placeholder="Input de solo lectura" type="text"/>
+            </label>
+            <label >
+                Input (desactivado)
+                <input disabled placeholder="Input desactivado" type="text"/>
+            </label>
+             <label >
+                Input (number)
+                <input placeholder="Edad Ej. 18" type="number" min="18" max="90"/>
+            </label>
+               <label >
+                Input (email)
+                <input placeholder="Correo Ej. corre@gmail.com" type="email"/>
+            </label>
+             <label >
+                Input (rango)
+                <input type="range" min="0" max="100" step="10"/>
+            </label>
+             <label >
+                Input (telefono)
+                <input type="tel" placeholder="(+51) 999 888 777"/>
+            </label>
+               <label >
+                Input (url)
+                <input type="url" placeholder="Ej. misitio.com"/>
+            </label>
+              <label >
+                Input (password)
+                <input type="password" placeholder="Password"/>
+            </label>
+              <label >
+                Input (tipo color)
+                <input type="color"/>
+            </label>
+             <label >
+                Input (busqueda)
+                <input type="search"/>
+            </label>
+                 <label >
+                Input (archivo - seleccionar un archivo a la vez) Ej. .png
+                <input type="file" accept="png"/>
+            </label>
+             <label >
+                Input (archivo - seleccionar multiples archivos) Ej. .png
+                <input type="file" accept="png" multiple/>
+            </label>
+              <input type="hidden" value="datos ocultos">
+              <input type="button" value="Hola soy un boton">
+              <button>Hola otra vez</button>
+              <input type="submit" value="Guardar">
+        </form>
+        <form>
+            <h2>Imput tipo fecha</h2>
+            <label>
+                Imput tipo fecha y hora
+                <input type="datetime-local">
+            </label>
+             <label>
+                Imput tipo fecha
+                <input type="date">
+            </label>
+              <label>
+                Imput tipo hora
+                <input type="time">
+            </label>
+               <label>
+                Imput tipo semana
+                <input type="week">
+            </label>
+             <label>
+                Imput tipo mes
+                <input type="month">
+            </label>
+
+            <input type="submit" value="Guardar">
+        </form>
+        <form>
+            <h2>Textarea</h2>
+            <label>
+              <textarea placeholder="Escribe una descripcion sobre ti..." rows="6" cols="9">Hola a todos</textarea>
+            </label>
+        </form>
+    </MAIN>
+</body>
+</html>

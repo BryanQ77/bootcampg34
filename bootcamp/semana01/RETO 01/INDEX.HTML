@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi página personal</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- Encabezado -->
+    <header class="container">
+
+        <h1>Mi página personal</h1>
+
+        <p>Bryan Quinta Ccosi</p>
+
+        <!-- Menú de navegación -->
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Sección sobre mí -->
+        <section id="sobre-mi">
+
+            <h2>Sobre mí</h2>
+
+            <img
+                src="imagen01.jpeg"
+                alt="Fotografía personal"
+                width="200"
+                height="200"
+            >
+
+            <p>
+                ¡Hola! Mi nombre es Bryan Quinta y soy Bach. de Ingeniería Mecánica.
+            </p>
+
+            <p>
+                Me apasiona el diseño de máquinas, la tecnología
+                y la fabricación digital. Me gusta aprender nuevas
+                herramientas y desarrollar proyectos que permitan
+                resolver problemas.
+            </p>
+
+        </section>
+
+        <!-- Sección de habilidades -->
+        <section id="habilidades">
+
+            <h2>Mis habilidades</h2>
+
+            <p>Estas son algunas de mis habilidades:</p>
+
+            <ul>
+                <li>Diseño mecánico y modelado 3D.</li>
+                <li>Diseño de piezas y ensamblajes.</li>
+                <li>Fabricación digital y prototipado.</li>
+                <li>Resolución de problemas técnicos.</li>
+                <li>Trabajo en equipo.</li>
+            </ul>
+
+        </section>
+
+        <!-- Sección de contacto -->
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>
+                Si deseas comunicarte conmigo, completa
+                el siguiente formulario.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="nombre">
+                    Nombre
+                    <input
+                        id="nombre"
+                        name="nombre"
+                        type="text"
+                        placeholder="Ingresa tu nombre"
+                        required
+                    >
+                </label>
+
+                <label for="correo">
+                    Correo electrónico
+                    <input
+                        id="correo"
+                        name="correo"
+                        type="email"
+                        placeholder="Ej. correo@gmail.com"
+                        required
+                    >
+                </label>
+
+                <label for="telefono">
+                    Teléfono
+                    <input
+                        id="telefono"
+                        name="telefono"
+                        type="tel"
+                        placeholder="(+51) 999 888 777"
+                    >
+                </label>
+
+                <label for="asunto">
+                    Asunto
+                    <input
+                        id="asunto"
+                        name="asunto"
+                        type="text"
+                        placeholder="Motivo del mensaje"
+                    >
+                </label>
+
+                <label for="mensaje">
+                    Mensaje
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        placeholder="Escribe tu mensaje..."
+                        rows="6"
+                        required
+                    ></textarea>
+                </label>
+
+                <button type="submit">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="container">
+
+        <hr>
+
+        <p>
+            &copy; 2026 Bryan Quinta.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
