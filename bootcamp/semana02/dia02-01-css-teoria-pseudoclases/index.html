@@ -22,14 +22,58 @@ button:disabled {
   background-color: lightgray;
 }
 input[type=checkbox]:checked{outline: 2px solid red;}
+.tip::before {
+  content: "💡 ";
+}
+
+.obligatorio::after {
+  content: " *";
+  color: red;
+}
+/*Selectores combindos*/
+/*Selectores descendiente =no usarlo*/
+article p{
+    border:1px solid red ;
+}
+/*Selector de hijo directo =no usarlo*/
+article > strong{
+    color: red;
+}
+p > strong{
+    color: blue;
+}
+/*Selector de hermano adyacente*/
+h2 + p{
+    font-weight: bold;
+    color: orange;
+}
+/*Selectores Multiples*/
+h1,h2,h3{
+    background-color: coral;
+}
     </style>
 </head>
 <body>
+
     <h1>Pseudoclases</h1>
     <p>Pasa el cursor por el botón y haz clic en el campo.</p>
     <input type="text" placeholder="Escribe aquí" />
     <button>Enviar</button>
     <button disabled>No disponible</button>
     <input type="checkbox">Apagado
+
+    <h1>Pseudoelementos</h1>
+    <p class="tip">Guarda tus archivos con frecuencia.</p>
+    <p class="obligatorio">Correo</p>
+    <input type="text" placeholder="¿Hola como estas?">
+<h1>Selectores combinados</h1>
+<article>
+    <h2>Bienvenidos</h2>
+    <p>Mi parrafo</p>
+    <p>Segundo parrafo con <strong>texto importante</strong></p>
+</article>
+<section>
+    <p>Otro parrafo fuera</p>
+</section>
 </body>
 </html>
