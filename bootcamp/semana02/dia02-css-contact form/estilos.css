@@ -1,5 +1,6 @@
 body {
   /* TODO: Añadan la fuente 'Karla' desde google fonts */
+  font-family: "Karla", sans-serif;
 
   background-color: hsl(148, 38%, 91%);
 
@@ -11,7 +12,7 @@ body {
 }
 
 .contact-form {
-  border: 1px solid red;
+  /* border: 1px solid red; */
 
   width: 400px;
   background-color: white;
@@ -20,7 +21,7 @@ body {
   background-color: hsl(0, 0%, 100%);
 
   padding: 32px;
-  border: 16px;
+  border-radius: 16px;
 }
 
 h1 {
@@ -60,11 +61,24 @@ textarea {
 /* TODO: Darle estilos al boton del formulario */
 
 input[type=submit] {
-
+  background-color: hsl(169, 82%, 27%);
+  color: hsl(0, 0%, 100%);
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
 }
 
 /* TODO: Darle estilos al query type del formulario */
 
 .query-type {
+  border: 1px solid hsl(186, 15%, 59%);
+  padding: 16px;
+  margin-top: 8px;
+  border-radius: 8px;
 
+  display: flex;
+  gap: 4px;
 }
